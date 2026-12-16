@@ -1,5 +1,5 @@
 import numpy as np,re
-exec(open(r"C:/Users/91630/AppData/Local/Temp/claude/s/460932768148/scratchpad/cap.py").read().split("for pk,n,w in")[0])
+exec(open(__import__("os").environ["CAP_SCRIPT"]).read().split("for pk,n,w in")[0])
 w=2408; P=[]
 NM=["swallowed jump","swallowed split","first 60ms jump","first 60ms split","60-150ms jump","60-150ms split","later","fire plain <150ms","fire extra <150ms","fire plain later","fire extra later"]
 for n in("2026-12-16 05-25-03","2026-12-16 05-28-49"):

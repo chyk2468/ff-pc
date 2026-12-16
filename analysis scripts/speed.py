@@ -1,5 +1,5 @@
 import numpy as np
-exec(open(r"C:/Users/91630/AppData/Local/Temp/claude/s/460932768148/scratchpad/cap.py").read().split("for pk,n,w in")[0])
+exec(open(__import__("os").environ["CAP_SCRIPT"]).read().split("for pk,n,w in")[0])
 w=2408; P=[]; ED=[0,300,1000,2500,5000,9000,1e9]; AG=[(0,.06),(.06,.15),(.15,9.1)]
 names=["swallowed"]+[f"{a*1000:.0f}-{min(b,1)*1000:.0f} ms, {lo:.0f}-{hi:.0f} px/s" for a,b in AG for lo,hi in zip(ED,ED[1:])]+["fire"]
 for n in("2026-12-16 04-21-48","2026-12-16 04-32-02","2026-12-16 05-25-03","2026-12-16 05-28-49"):

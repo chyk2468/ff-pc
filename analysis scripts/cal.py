@@ -1,6 +1,6 @@
 """Slow, exact drags in Training; records the phone and the time of every touch."""
 import sys,time,subprocess,json,ctypes
-sys.dont_write_bytecode=True; sys.path.insert(0,r"C:\Users\91630\Desktop\ff-pc\keymapper")
+sys.dont_write_bytecode=True; sys.path.insert(0,str(__import__("pathlib").Path(__file__).resolve().parent.parent/"keymapper"))
 from touch import *
 ctypes.WinDLL("winmm").timeBeginPeriod(1)
 out,tests=sys.argv[1],json.load(open(sys.argv[2]))
