@@ -1,0 +1,256 @@
+{
+  "aspect": 2.22962962962963,
+  "stick": {
+    "x": 0.1852,
+    "y": 0.753,
+    "radius": 0.048,
+    "keys": [
+      "W",
+      "A",
+      "S",
+      "D"
+    ]
+  },
+  "look": {
+    "x": 0.745,
+    "y": 0.5
+  },
+  "buttons": [
+    {
+      "name": "Fire",
+      "key": "Left click",
+      "x": 0.8141,
+      "y": 0.6904,
+      "aim": true,
+      "hold": false,
+      "keeps_camera": false
+    },
+    {
+      "name": "Scope",
+      "key": "Right click",
+      "x": 0.9177,
+      "y": 0.5288,
+      "hold": false,
+      "keeps_camera": false
+    },
+    {
+      "name": "Jump",
+      "key": "Space",
+      "x": 0.9177,
+      "y": 0.703,
+      "hold": false,
+      "keeps_camera": true
+    },
+    {
+      "name": "Crouch",
+      "key": "C",
+      "x": 0.9333250000000001,
+      "y": 0.8897470383275261,
+      "hold": false,
+      "keeps_camera": false
+    },
+    {
+      "name": "Prone",
+      "key": "Z",
+      "x": 0.8463,
+      "y": 0.9002,
+      "hold": false,
+      "keeps_camera": false
+    },
+    {
+      "name": "Run",
+      "key": "Shift",
+      "x": 0.1456,
+      "y": 0.5237,
+      "hold": false,
+      "keeps_camera": false
+    },
+    {
+      "name": "Bag",
+      "key": "Caps",
+      "x": 0.0963,
+      "y": 0.9019,
+      "hold": false,
+      "keeps_camera": false
+    },
+    {
+      "name": "Med kit",
+      "key": "Tab",
+      "x": 0.2791,
+      "y": 0.9019,
+      "hold": false,
+      "keeps_camera": false
+    },
+    {
+      "name": "Pick up / use",
+      "key": "F",
+      "x": 0.6243541666666667,
+      "y": 0.5179105691056911,
+      "hold": false,
+      "keeps_camera": false
+    },
+    {
+      "name": "Weapon 1",
+      "key": "1",
+      "x": 0.8773,
+      "y": 0.0973,
+      "hold": false,
+      "keeps_camera": false
+    },
+    {
+      "name": "Weapon 2",
+      "key": "1",
+      "x": 0.8245,
+      "y": 0.2098,
+      "hold": false,
+      "keeps_camera": false
+    },
+    {
+      "name": "Pistol",
+      "key": "2",
+      "x": 0.8766,
+      "y": 0.2098,
+      "hold": false,
+      "keeps_camera": false
+    },
+    {
+      "name": "Melee",
+      "key": "3",
+      "x": 0.9286,
+      "y": 0.2098,
+      "hold": false,
+      "keeps_camera": false
+    },
+    {
+      "name": "Grenade",
+      "key": "G",
+      "x": 0.6444,
+      "y": 0.9002,
+      "hold": true,
+      "keeps_camera": false
+    },
+    {
+      "name": "Gadget",
+      "key": "Q",
+      "x": 0.7333,
+      "y": 0.9019,
+      "hold": false,
+      "keeps_camera": false
+    },
+    {
+      "name": "Heart button",
+      "key": "B",
+      "x": 0.5819,
+      "y": 0.6142,
+      "hold": false,
+      "keeps_camera": false
+    },
+    {
+      "name": "Map",
+      "key": "M",
+      "x": 0.1075,
+      "y": 0.1337,
+      "hold": false,
+      "keeps_camera": false
+    },
+    {
+      "name": "Reload",
+      "key": "R",
+      "x": 0.9208333333333333,
+      "y": 0.0851305334846765,
+      "hold": false,
+      "keeps_camera": false
+    },
+    {
+      "name": "Gloo wall",
+      "key": "E",
+      "x": 0.75855,
+      "y": 0.7465783972125436,
+      "hold": true,
+      "keeps_camera": false
+    },
+    {
+      "name": "Crouch with wall",
+      "key": "E",
+      "x": 0.9223958333333333,
+      "y": 0.9071348813050316,
+      "hold": false,
+      "keeps_camera": false
+    },
+    {
+      "name": "New",
+      "key": "T",
+      "x": 0.7604166666666666,
+      "y": 0.05902383654937571,
+      "hold": false,
+      "keeps_camera": false
+    },
+    {
+      "name": "New",
+      "key": "X",
+      "x": 0.6,
+      "y": 0.8297389330306469,
+      "hold": false,
+      "keeps_camera": false
+    },
+    {
+      "name": "Gadget 2",
+      "key": "V",
+      "x": 0.6255,
+      "y": 0.751,
+      "hold": false,
+      "keeps_camera": false
+    },
+    {
+      "name": "New",
+      "key": "F",
+      "x": 0.934375,
+      "y": 0.3426248548199768,
+      "hold": false,
+      "keeps_camera": false
+    },
+    {
+      "name": "New",
+      "key": "G",
+      "x": 0.8838541666666666,
+      "y": 0.3437862950058072,
+      "hold": false,
+      "keeps_camera": false
+    },
+    {
+      "name": "New",
+      "key": "H",
+      "x": 0.8322916666666667,
+      "y": 0.34262485481997673,
+      "hold": false,
+      "keeps_camera": false
+    },
+    {
+      "name": "New",
+      "key": "J",
+      "x": 0.7791666666666667,
+      "y": 0.33681765389082463,
+      "hold": false,
+      "keeps_camera": false
+    },
+    {
+      "name": "New",
+      "key": "Enter",
+      "x": 0.3609375,
+      "y": 0.9291521486643438,
+      "hold": false,
+      "keeps_camera": false
+    }
+  ],
+  "speed_x": 0.13,
+  "speed_y": 0.24,
+  "label_opacity": 0.45,
+  "label_size": 0.019,
+  "raw_mouse": true,
+  "glide": 0.06,
+  "test_log": false,
+  "labels": true,
+  "turn_gap": {
+    "E": 0.6
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "camera": false,
+  "aspect": 2.2296,
+  "stick": {
+    "name": "Shot",
+    "x": 0.1268,
+    "y": 0.5625,
+    "radius": 0.05,
+    "keys": [
+      "W",
+      "A",
+      "S",
+      "D"
+    ]
+  },
+  "buttons": [
+    {
+      "name": "Hit",
+      "key": "Space",
+      "x": 0.8789,
+      "y": 0.7905,
+      "hold": false,
+      "keeps_camera": false
+    },
+    {
+      "name": "Ready",
+      "key": "R",
+      "x": 0.9398,
+      "y": 0.7558,
+      "hold": false,
+      "keeps_camera": false
+    },
+    {
+      "name": "Special",
+      "key": "F",
+      "x": 0.8815,
+      "y": 0.478,
+      "hold": false,
+      "keeps_camera": false
+    },
+    {
+      "name": "Shot type left (LT)",
+      "key": "Q",
+      "x": 0.8076,
+      "y": 0.5845,
+      "hold": false,
+      "keeps_camera": false
+    },
+    {
+      "name": "Shot type right (RT)",
+      "key": "E",
+      "x": 0.9534,
+      "y": 0.5845,
+      "hold": false,
+      "keeps_camera": false
+    },
+    {
+      "name": "Leave",
+      "key": "V",
+      "x": 0.8784,
+      "y": 0.7014,
+      "hold": false,
+      "keeps_camera": false
+    }
+  ],
+  "glide": 0.0,
+  "label_opacity": 0.45,
+  "label_size": 0.017,
+  "labels": true,
+  "test_log": false,
+  "phone_screen": [
+    "--video-codec=h264",
+    "--max-size=1600",
+    "--video-bit-rate=12M"
+  ]
+}

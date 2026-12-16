@@ -1,0 +1,10 @@
+# Gameplay recordings and their logs (personal, large)
+Test logs/
+Test logs - */
+# Old backups: git history replaces them
+old version*/
+old version*
+# Python cache and scratch files
+__pycache__/
+*.pyc
+*.tmp
